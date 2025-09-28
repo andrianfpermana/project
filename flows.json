@@ -345,8 +345,8 @@
         "complete": "false",
         "statusVal": "",
         "statusType": "auto",
-        "x": 420,
-        "y": 140,
+        "x": 500,
+        "y": 180,
         "wires": []
     }
 ]
