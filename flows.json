@@ -348,5 +348,50 @@
         "x": 500,
         "y": 180,
         "wires": []
+    },
+    {
+        "id": "0e9698ebca3faaa1",
+        "type": "inject",
+        "z": "2dc4f73dc0c068be",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 200,
+        "y": 260,
+        "wires": [
+            [
+                "f0c9a5c99ea716e2"
+            ]
+        ]
+    },
+    {
+        "id": "f0c9a5c99ea716e2",
+        "type": "debug",
+        "z": "2dc4f73dc0c068be",
+        "name": "debug 2",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 560,
+        "y": 260,
+        "wires": []
     }
 ]
